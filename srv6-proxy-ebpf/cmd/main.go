@@ -420,9 +420,9 @@ func runLaneBasedProxy(){
     spec.Maps["lane_table"].MaxEntries = uint32(n)
     spec.Maps["sfc_lane_map"].MaxEntries = uint32(n)
 
-   if err := spec.Variables["n"].Set(uint32(n)); err != nil {
-       log.Fatal("set n: ", err)
-   }
+    if err := spec.Variables["n"].Set(uint32(n)); err != nil {
+        log.Fatal("set n: ", err)
+    }
 
     base, err := ebpf.NewCollectionWithOptions(
 		spec,
